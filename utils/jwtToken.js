@@ -16,8 +16,8 @@ export const sendToken = (user, statusCode, message, res) => {
     .status(statusCode)
     .cookie("token", token, {
       httpOnly: true,
-      secure: false,         // true only in https
-      sameSite: "lax",       // important for localhost
+      secure: true,         // true only in https
+      sameSite: "None",       // important for localhost
       path: "/",             // important
       expires: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000),
     })

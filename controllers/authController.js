@@ -228,6 +228,8 @@ export const logout = catchAsyncErrors(async (req, res) => {
     .cookie("token", "", {
       expires: new Date(Date.now()),
       httpOnly: true,
+      secure: true,         // true only in https
+      sameSite: "None",
     })
     .json({
       success: true,
