@@ -19,7 +19,7 @@ export const sendToken = (user, statusCode, message, res) => {
       secure: false,         // true only in https
       sameSite: "lax",       // important for localhost
       path: "/",             // important
-      expires: new Date(Date.now() + 7 * 24 * 60 * 60 * 1000),
+      expires: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000),
     })
     .json({
       success: true,
